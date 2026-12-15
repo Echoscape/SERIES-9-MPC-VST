@@ -1,0 +1,47 @@
+{
+  "name": "Series 9",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EWN8",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Series 9",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Effect"
+    },
+    {
+      "parameter": 3,
+      "label": "Mod"
+    },
+    {
+      "parameter": 4,
+      "label": "Ctrl"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 6,
+      "label": "Voice"
+    },
+    {
+      "parameter": 5,
+      "label": "Engine"
+    },
+    {
+      "parameter": 2,
+      "label": "Dry"
+    }
+  ],
+  "file32": "VST/series-9-arm32.so",
+  "file64": "VST/series-9-arm64.so",
+  "description": "Series 9: polyphonic guitar-to-instrument pedal. Play chords and hear organs, tape strings/flutes/choirs, electric pianos, poly synths, string machines, sub basses and chiptune arps - 8 engines x 9 voices, no MIDI, instant chord tracking.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}
