@@ -17,8 +17,17 @@ pedals do: **no MIDI, no pitch detection, chords track instantly and never glitc
 
 ## Download
 
-Download **[`series-9-1.0.0-mpc.zip`](https://github.com/Echoscape/SERIES-9-MPC-VST/raw/main/download/series-9-1.0.0-mpc.zip)** (also in the [`download`](download/) folder), and hear a [1-minute demo](download/series-9-demo.mp3). Unzip it and copy the
-`ECHOSCAPE - VST - Series 9` folder into **VST2 Plugins** on your MPC drive.
+### Series 9 1.0.0: one zip per platform
+
+| File | For |
+|---|---|
+| [Series-9-1.0.0-MPC-Gen1.zip](releases/Series-9-1.0.0-MPC-Gen1.zip) | MPC standalone, 32-bit models (Live, Live II, One, X, Key 61, Force) |
+| [Series-9-1.0.0-MPC-Gen2.zip](releases/Series-9-1.0.0-MPC-Gen2.zip) | MPC standalone, 64-bit models (Live 3, One gen2 and newer) |
+| [Series-9-1.0.0-Windows-VST3.zip](releases/Series-9-1.0.0-Windows-VST3.zip) | Windows 64-bit DAWs, VST3 |
+| [Series-9-1.0.0-Windows-CLAP.zip](releases/Series-9-1.0.0-Windows-CLAP.zip) | Windows 64-bit DAWs, CLAP |
+
+Each zip has an INSTALL.txt. Not sure which MPC zip you need? Install from the ECHOSCAPE Plugin Store, which works on every model.
+The Windows versions use your DAW's standard parameter controls (no custom screen).
 
 ## Pages
 
